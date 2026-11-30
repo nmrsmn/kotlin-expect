@@ -12,7 +12,7 @@ plugins {
     base
 }
 
-val ktlint: Configuration by configurations.creating
+val ktlint = configurations.create("ktlint")
 
 dependencies {
     ktlint(libs.ktlint) {
@@ -22,7 +22,7 @@ dependencies {
     }
 }
 
-val ktlintCheck by tasks.registering(JavaExec::class) {
+val ktlintCheck = tasks.register("ktlintCheck", JavaExec::class) {
     group = LifecycleBasePlugin.VERIFICATION_GROUP
     description = "Check Kotlin code style"
     classpath = ktlint
