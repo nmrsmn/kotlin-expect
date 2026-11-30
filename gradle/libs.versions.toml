@@ -1,5 +1,5 @@
 [versions]
-kotlin-expect = "0.3-SNAPSHOT"
+kotlin-expect = "0.3"
 
 detekt = "2.0.0-alpha.6"
 dokka = "2.3.0"
