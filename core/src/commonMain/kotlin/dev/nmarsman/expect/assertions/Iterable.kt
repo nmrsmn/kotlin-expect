@@ -188,7 +188,7 @@ fun <T : Iterable<E>, E> Assertion.Builder<T>.containsExactly(elements: Collecti
                             index >= original.size ->
                                 fail()
 
-                            original[index] === element ->
+                            original[index] == element ->
                                 pass()
 
                             else ->
